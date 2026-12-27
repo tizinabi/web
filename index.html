@@ -1,44 +1,29 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Landing Page</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>tizinabi.</title>
+<meta name="description" content="tizinabi. coming soon">
+<meta name="theme-color" content="#1f2023">
+<meta property="og:title" content="tizinabi.">
+<meta property="og:description" content="coming soon">
+<meta property="og:url" content="https://tizinabi.com/">
+<link rel="canonical" href="https://tizinabi.com/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231f2023'/%3E%3Ccircle cx='16' cy='16' r='7' fill='%238f00f1'/%3E%3C/svg%3E">
+<style>
+/* outfit (SIL OFL 1.1), subset to only the letters on this page */
+@font-face{font-family:"T";font-weight:900;src:url(data:font/woff2;base64,d09GMgABAAAAAARsABAAAAAACHAAAAQRAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGjQbgXYcVgZgP1NUQVQqAFwRCAqERINEATYCJAMkCxQABCAFg1AHIAwHG8YGCD4FcGMIOLJ+i6IhQ1IMDLXYGau2Y3cPSYRy0Ij3vv7LBv//jmX3/SSDpAokGWVZkQLW7NmIVuPxqGpM7ZKsXLQ7/7/e183kj9TZ0UhMvvzyhp0qtYBquYQWqrbcs6eHeHj+Xj33ZaxlkgLHumxxAt6aF6glrH1q9Y8GeNDZ7sPf7P1BDVoDs0UwKYQ4kLDuDpdNnljb4DpAjzNUI6w0qWuAf23YyYmun3/e+M0YaalpnnuX9qmywnAvgUAjG2vRWNPTNMGAftFet/Te6YGkt59vsDPI3YPJl7EsbY1ACjQARKIEpMpNhKQAiIfHyU0goQXH4pxfWgtO7zw2gBMP+FQa3uTIADbIRfEMbRKmhpVIQNAkTCKKIwkh3wQRUToeJFL9lKj6rVH91cDvj5skAQsEEhEAQHU8e/tCz1wpOEDkEhhfHBUjtvTvAhgwjkiMOGA8gKAF39VKHvDSTnWFtMeLLlcjFfVpjbxM82IftBGA2W50D1yEEuEXxf/1QeFSu/7aZ5nj7RUcEEBZ+oEGtkv6r6CEADUsbkoVJgQYAdR1lwAw4EAJSaBEYgqQEWMi2gnUDLD+qoJ2fP4T99quDFoAVlVV9xkHUAAUAbeADwDgAYDjGGMcR5OsdT7q4h2KPoIIwd9damnk3RrVtvXqZTjQuX6+fF6QgfNTGLkfcXp6lKzUE0nbrB4bj2xxkqCL03l+biRtsQ4atZ1cpFEkTcbayAupJpM94LSX2RkSODRYHsq7sH5V8GRI+j0izcrFfrHWMzuSqV0sdWXZSbcutbbgv3OnzkpBJSUpojozL7LQi+Q9eNLpC7v+g2/F5rm55dWZOxSWh+0ej+6+i+9Y7bTO+zeaXcw1ZV5RRbrMVLGkJBXpsnpsv3y/nLqrp4ZLdsvrYFisu3teLlDZK3vaRI4YNUb122P6QTX3dnLP768k/qmxda3RKXHVFF0Zl/W3wUD7X7fXoGRpokXp+rn4Z73+rjccVDt3UHSeIceMX9qEKCcDNyL9PfIeRxw/xtEjABDQ5iYnfTucR/9Rc5+AL/8tgR8zIv6rjk2wryDCAAjX1Zj9gWCl1wESqY6na4wkAVxtNh1+RKWqNPsaovHfIn17uj4oBIh7QsY8q650DlIf5jTV48Aj0Hip2MKbjHe80+qu1aP4YNgPXEQlOBqJVEw9kBIkYhFyGJn0QdSUVDA/HAaH5aeWipyfCl0wBTXWtxJipCEnla/J8rJVjBCRasK6G4eZiJLRaEpq8PIuAoqUkR7deSc1Y8nl0fIZGWCicEA6vb+qZlBNTqmLDg9hUVgMRgoFhKeU0gE0GqiPISL1UO38/M9FSQEzMtIRtWBQklA4Cdq6hTQoNlKTPa1nk9IiAVClWyT3jfy/Gh8HAA==) format("woff2")}
+@font-face{font-family:"T";font-weight:300;src:url(data:font/woff2;base64,d09GMgABAAAAAAR0ABAAAAAACFgAAAQXAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGhwbgQ4cKgZgP1NUQVQqAFwRCAqFWIR8ATYCJAMkCxQABCAFg1AHIAwHG9IGQB4D7gqk8EifXoWu1mlFJxLF89/vx2/tc99/Xwz3xDD9U8VDJRRInqmESPXpJl3EIt6ovJ/Ps14xgDMu+FNonHZAFDtNytWps8IN9AlCelrQ/Q/gD/v/v3faXBqPbYmkAScy1qJJWTQmXo/6ggHFv8D2Au08DXhrIJrv1h4sCBLxMdb+BnXr0BUFU4BSookRoyKYsAnC3GGoaoLQI/0uEkJ18N6oOzzsIMGfKdQpxRhTNiCyTT6WBtHhu70v3yBZsqtG6fXecF5aSz26W3Do8W0Y3hUeAR/qDLMNwP6tlxwClETQDvvP4N84HIdxthf//9C+hw0E8qb2AFgnQMSYYBEGVmGeMppcDAZQAukYAoBCwyIswSJse4AZY0pvnUFGZhTnAAnJeufhu1WWW2axBTFqF2X4b3ZV42ABMIO/ILsAQAeIpmj/EtYsighnB7OjsAB2+Dxe/xyaZox5vUFz7wh12+jAObdvg+f1naC5Xn7e4dv6VH7BzusyBqO1hRHE9HTQ4pO5kw5rRIK5Xi+gvfFYQcyeOdsytn1y7laey6eBOscsCuePQ44vACFPcY48TbjM4512Tk3Yn7MDePZi8xz6Kq/QsmuMsaMP6IsnGe+pNREuzvMwz837dy6cAM+r5AA9WVhI6fWFJFmgl3fmfr43uSQ5F1UL+TUynF/XA4gj+QuT37G7csH/6W5Slnb3YDNXU9fTXOEOsYSYJxlOEXnDpIq4XWTM044jCI3FmFekbOHKqhqnN8irmnmcYmkZl1MlwzmV5XyptIrPq8QRv7qSB6VvSulMbfTh6JhD0bHbY6J3QOkbA/0X0+gJedau3Nw/CnFtHR9HNXxRrVKoYSoyNVdko9oGPkJ1+4CVi/LLqnTcW3mcj3JpY5NYqWjERa0ybCVtoCFpnCCLCik9UWglCwm9taCQJAwU31pElKAqoaAexwU1VUIkXTELl80T6PGcndHTy6/sNWACcQmWWr++KPJwCY9jKcOQvDl7weWKN7nCR8lJPevadY8SwoKOCgAIsvzs0p/Hvb1hun/+jfUC8Onj03+Ab3NxvP9TSEK+tusAeuVnecICM9v1jLsxBH7ReG2H1rzGKQNw3aFp9VBamNJS4WQLpPACwbgrQh3kG8Xbmuso39AFAJfBIYkltkjKjHuSZqvLsLOSjJjzQ9xbEqTGYMBUyk7EYMNEmqAExWYSBzMjExcMIoFIYZqYDMPUcnMZYbYYXMeBYjFskAumSD+qCcXBCcNh4uJi46QhJmZkHuhuA0QGUazEcbHMKBm6kAGF5OLE1Vkq+1YzUoNhRm6j+jlIiUhJSGiNcOhnpPWlC4ktaQdn5m4SNh6L0QgXCmWUUycJETURRKk7IqHVfg/9VXyYBfqGFSGlN/J/+rr5AAAA) format("woff2")}
+*{margin:0;box-sizing:border-box}
+body{min-height:100vh;min-height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:24px;background:#1f2023;text-align:center;font-family:"T",system-ui,sans-serif}
+h1{font-weight:900;line-height:1;color:#8f00f1;font-size:clamp(3.5rem,17vw,12rem);letter-spacing:-.035em}
+p{font-weight:300;color:#d6d6da;margin-top:clamp(.75rem,2vw,1.5rem);font-size:clamp(1rem,2vw,1.5rem);letter-spacing:.06em}
 
-  <!-- Google Fonts fallback (optional if Calibre not hosted) -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap" rel="stylesheet">
-
-  <style>
-    /* Import Calibre if you have a local file */
-    @font-face {
-      font-family: 'Calibre';
-      src: url('fonts/Calibre-Regular.woff2') format('woff2'),
-           url('fonts/Calibre-Regular.woff') format('woff');
-      font-weight: 400;
-      font-style: normal;
-    }
-
-    html, body {
-      height: 100%;
-      margin: 0;
-      font-family: 'Calibre', 'Inter', sans-serif; /* fallback to Inter then sans-serif */
-      background-color: #111; /* dark background for luxury feel */
-      color: #fff; /* white text */
-      display: flex;
-      justify-content: center;
-      align-items: center;
-      text-align: center;
-    }
-
-    h1 {
-      font-size: 3rem;
-      line-height: 1.2;
-    }
-  </style>
+</style>
 </head>
 <body>
-  <h1>Welcome to My Luxury Brand</h1>
+<h1>tizinabi.</h1>
+<p>coming soon</p>
 </body>
 </html>
