@@ -29,5 +29,13 @@ h1 a:focus-visible{outline:2px solid #dfc8ff;outline-offset:4px}
 <body>
 <h1>tizinabi<a href="https://www.elongilad.com/en/etymology/%D7%98%D7%99%D7%96%D7%A0%D7%91%D7%99" aria-label="What tizinabi means">.</a></h1>
 <p>coming soon</p>
+<script>
+// Desktop (mouse or trackpad): open the dot's link in a new tab. Phones and tablets: same tab.
+if (matchMedia('(hover: hover) and (pointer: fine)').matches) {
+  const dot = document.querySelector('h1 a');
+  dot.target = '_blank';
+  dot.rel = 'noopener';
+}
+</script>
 </body>
 </html>
