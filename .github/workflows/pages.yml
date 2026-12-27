@@ -19,7 +19,7 @@ jobs:
     steps:
       - uses: actions/checkout@v7
       - uses: actions/configure-pages@v6
-      - run: mkdir _site && cp index.html share.png icon.png _site/
+      - run: mkdir _site && cp index.html share.png icon.png dot.png _site/
       - uses: actions/upload-pages-artifact@v5
         with:
           path: _site
